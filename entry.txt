@@ -1,0 +1,1 @@
+Your PR description says 'minor cleanup', but the diff touches the auth middleware, the billing job, and a file called dont_touch_this.js — so we're going to sit here until one of us explains the word 'minor'.
